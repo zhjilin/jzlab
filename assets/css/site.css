@@ -96,8 +96,8 @@ body { margin:0; }
 #jz-refined-preview .jz-team-group h2 { margin:0 0 12px; font-size:25px; font-weight:500; line-height:1.2; letter-spacing:-.7px; }
 #jz-refined-preview .jz-team-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:18px; }
 #jz-refined-preview .jz-person { min-width:0; }
-#jz-refined-preview .jz-person-photo { display:block; width:100%; height:112px; object-fit:cover; object-position:center; background:var(--jz-panel); }
-#jz-refined-preview .jz-person-monogram { display:grid; place-items:center; width:100%; height:112px; color:var(--jz-muted); font-size:34px; letter-spacing:-1px; background:var(--jz-panel); border-bottom:1px solid var(--jz-line); }
+#jz-refined-preview .jz-person-photo { display:block; width:100%; height:auto; aspect-ratio:1.71/1; object-fit:cover; object-position:center 28%; background:var(--jz-panel); }
+#jz-refined-preview .jz-person-monogram { display:grid; place-items:center; width:100%; aspect-ratio:1.71/1; color:var(--jz-muted); font-size:34px; letter-spacing:-1px; background:var(--jz-panel); border-bottom:1px solid var(--jz-line); }
 #jz-refined-preview .jz-person h3 { margin:10px 0 5px; font-size:17px; font-weight:500; letter-spacing:-.4px; line-height:1.3; }
 #jz-refined-preview .jz-person p { color:var(--jz-muted); margin:0; font-size:11px; line-height:1.65; overflow-wrap:anywhere; }
 #jz-refined-preview .jz-lab-updates { padding:20px 0 0; border-top:1px solid var(--jz-line); }
@@ -134,8 +134,10 @@ body { margin:0; }
 #jz-refined-preview .jz-login h1,
 #jz-refined-preview .jz-member-top h1 { font-family:'Segoe UI Variable Display','Segoe UI',Arial,sans-serif; font-weight:700; letter-spacing:-.035em; }
 @media(prefers-reduced-motion:reduce) { #jz-refined-preview .jz-year { transition:none; } }
+@media(max-width:980px) { #jz-refined-preview .jz-team-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:760px) {
-  #jz-refined-preview .jz-team-grid { gap:12px; }
+  #jz-refined-preview .jz-team-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  #jz-refined-preview .jz-person h3 { font-size:16px; }
   #jz-refined-preview .jz-header, #jz-refined-preview .jz-focus, #jz-refined-preview .jz-section, #jz-refined-preview .jz-footer, #jz-refined-preview .jz-member-top { padding-left:24px; padding-right:24px; }
   #jz-refined-preview .jz-paper { grid-template-columns:1fr; }
   #jz-refined-preview .jz-paper h3 { font-size:26px; }
