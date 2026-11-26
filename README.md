@@ -1,6 +1,6 @@
 # JZ LAB — minimal Jekyll source
 
-A compact Jekyll site adapted from the approved website and workspace previews. Plain HTML, CSS and JavaScript; no Node build, JavaScript framework, theme, CMS subscription or backend is required for the included prototype.
+A compact Jekyll site adapted from the approved website design. Plain HTML, CSS and JavaScript; no Node build, JavaScript framework, theme, CMS subscription or backend is required.
 
 ## Included
 
@@ -10,7 +10,7 @@ A compact Jekyll site adapted from the approved website and workspace previews. 
 - Highlight: scrollable/draggable year chain, authorship colors, enlarged selected year, and expandable paper figures.
 - Separate Publications page with all 28 recorded ORCID works, ordered newest first.
 - 27 paper figure images from the current preview. The Methods in Molecular Biology chapter has no supplied figure and remains a text entry.
-- Compact Team page, PI biography, the approved five-student roster, and lab updates.
+- Compact Team page, PI biography, grouped roster (PhD / Master / Undergraduate FYP / Rotation) and lab updates.
 - The Lab workspace (private projects, reports, protocols, wiki) is **not** in this repository. It is hosted separately in WorkBuddy and requires authorisation; this package contains only the public website.
 
 ## Build files
