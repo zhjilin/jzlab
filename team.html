@@ -1,0 +1,28 @@
+---
+layout: default
+title: Team
+nav: team
+permalink: /team/
+---
+<section class="jz-section" id="jz-team-page" aria-label="Team page">
+        <div class="jz-section-head"><h1 class="jz-page-heading">Team</h1></div>
+        <article class="jz-pi" aria-label="Principal investigator profile">
+          <img class="jz-pi-photo" id="jz-pi-portrait" alt="Jilin Zhang" src="{{ site.data.site.pi_portrait | relative_url }}">
+          <div class="jz-pi-content">
+            <div class="jz-pi-intro">
+            <div class="jz-kicker">Principal investigator</div>
+            <h2 class="jz-pi-name">Jilin Zhang</h2>
+            <p class="jz-pi-title">Assistant Professor<br>Department of Biomedical Sciences<br>City University of Hong Kong</p>
+            </div>
+            <div class="jz-pi-description">
+            <p class="jz-pi-bio">His research focuses on dissecting the functional roles of regulatory elements encrypted in the genome.</p>
+            <details class="jz-pi-details" id="jz-pi-details"><summary>Biography</summary><p>Dr. Zhang received his BSc in Bioengineering at Beijing Institute of Technology in 2008, MSc in Biophysics at Beijing Jiaotong University in 2010, and PhD in Medical Science at Karolinska Institutet in 2020.</p></details>
+            </div>
+            <div class="jz-pi-links"><a href="https://scholars.cityu.edu.hk/en/persons/jilzhang/" target="_blank" rel="noopener">CityUHK profile ↗</a><a href="https://orcid.org/0000-0002-9976-1605" target="_blank" rel="noopener">ORCID ↗</a><a href="mailto:jilzhang@cityu.edu.hk">Contact</a></div>
+          </div>
+        </article>
+        <section class="jz-team-group" aria-label="Students"><h2>Students</h2><div class="jz-team-grid" id="jz-student-grid">
+{% for person in site.data.team %}<article class="jz-person" data-group="{{ person.group }}">{% if person.portrait %}<img class="jz-person-photo" src="{{ person.portrait | relative_url }}" alt="{{ person.name }}" loading="lazy">{% else %}<div class="jz-person-monogram" aria-hidden="true">{{ person.initials }}</div>{% endif %}<h3>{{ person.name | escape }}</h3><p>{{ person.status | escape }}</p>{% if person.detail %}<p>{{ person.detail | escape }}</p>{% endif %}</article>{% endfor %}
+</div></section>
+        <section class="jz-lab-updates" aria-label="Lab updates"><h2>Lab updates</h2>{% assign updates = site.data.news | sort: 'date' | reverse %}<ul class="jz-update-list" id="jz-lab-updates-list">{% for update in updates limit:3 %}{% include news-item.html update=update %}{% endfor %}</ul>{% if updates.size > 3 %}<details class="jz-earlier-updates"><summary>Earlier updates</summary><ul class="jz-update-list">{% for update in updates offset:3 %}{% include news-item.html update=update %}{% endfor %}</ul></details>{% endif %}</section>
+      </section>

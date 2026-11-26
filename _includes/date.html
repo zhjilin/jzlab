@@ -1,0 +1,1 @@
+{% assign pieces = include.value | split: '-' %}{% if pieces.size == 1 %}{{ include.value }}{% elsif pieces.size == 2 %}{{ include.value | append: '-01' | date: '%b %Y' }}{% else %}{{ include.value | date: '%-d %b %Y' }}{% endif %}

@@ -1,0 +1,41 @@
+---
+layout: default
+title: Research
+nav: research
+---
+{% include research.html %}
+{% assign papers = site.data.publications | sort: 'date' | reverse %}
+{% assign groups = papers | group_by: 'year' | sort: 'name' | reverse %}
+{% assign newest = groups.first.name | plus: 0 %}
+{% assign oldest = groups.last.name | plus: 0 %}
+<section class="jz-section" id="jz-papers">
+  <div class="jz-section-head"><h2>Highlight</h2>
+    <div class="jz-year-legend" aria-label="Publication year color legend">
+      <span class="jz-year-legend-item"><span class="jz-year-swatch is-lead" aria-hidden="true"></span>Co-first &amp; corresponding-author papers</span>
+      <span class="jz-year-legend-item"><span class="jz-year-swatch" aria-hidden="true"></span>Other publication years</span>
+    </div>
+  </div>
+  <div class="jz-timeline">
+    <button type="button" class="jz-year-arrow" id="jz-year-prev" aria-label="Newer publication year" disabled>‹</button>
+    <div class="jz-year-rail" id="jz-year-rail" aria-label="Scrollable publication year scale"><div class="jz-year-chain">
+      {% assign range = (oldest..newest) | reverse %}
+      {% for year in range %}
+        {% assign entries = papers | where: 'year', year %}
+        {% assign lead = entries | where_exp: 'paper', 'paper.role != nil' %}
+        <div class="jz-year-slot"><button type="button" class="jz-year{% if lead.size > 0 %} has-lead-paper{% endif %}" data-year="{{ year }}" aria-pressed="{% if year == newest %}true{% else %}false{% endif %}" aria-label="{{ year }} · {{ entries.size }} publications{% if lead.size > 0 %} · Includes co-first or corresponding-author papers{% endif %}"{% if entries.size == 0 %} disabled{% endif %}>{{ year }}</button><span class="jz-year-count">{% if entries.size > 0 %}{{ entries.size }} {% if entries.size == 1 %}paper{% else %}papers{% endif %}{% else %}—{% endif %}</span></div>
+      {% endfor %}
+    </div></div>
+    <button type="button" class="jz-year-arrow" id="jz-year-next" aria-label="Older publication year">›</button>
+  </div>
+  <div class="jz-paper-list" id="jz-paper-list" aria-live="polite">
+    {% for paper in papers %}
+      <article class="jz-paper{% unless paper.figure %} is-text-only{% endunless %}" data-year="{{ paper.year }}" data-doi="{{ paper.doi }}" data-date="{{ paper.date }}"{% unless paper.year == newest %} hidden{% endunless %}>
+        {% if paper.figure %}<div class="jz-figure"><div class="jz-figure-top"><span>{{ paper.figure_label | escape }}</span><button class="jz-text-button" type="button" data-enlarge aria-expanded="false">Enlarge figure</button></div><img class="jz-figure-image" src="{{ paper.figure | relative_url }}" alt="{{ paper.figure_label | escape }} from {{ paper.title | escape }}" width="{{ paper.figure_width }}" height="{{ paper.figure_height }}" style="height:auto" loading="lazy" decoding="async"></div>{% endif %}
+        <div class="jz-paper-copy"><div class="jz-kicker">{{ paper.journal | escape }} · {{ paper.year }}</div><h3>{{ paper.title | escape }}</h3>{% if paper.role %}<span class="jz-role">{{ paper.role }}</span>{% endif %}
+          <div class="jz-paper-links"><a href="https://doi.org/{{ paper.doi }}" target="_blank" rel="noopener">Read paper ↗</a>{% if paper.figure_source %}<a href="{{ paper.figure_source }}" target="_blank" rel="noopener">{% if paper.figure_source_is_pdf %}Figure source PDF ↗{% else %}Original figure ↗{% endif %}</a>{% endif %}</div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+  <noscript><p class="jz-small">Enable JavaScript to browse Highlight by year. The complete list is on the <a href="{{ '/publications/' | relative_url }}">Publications page</a>.</p></noscript>
+</section>

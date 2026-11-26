@@ -1,0 +1,17 @@
+---
+layout: default
+title: Publications
+nav: publications
+permalink: /publications/
+---
+{% assign papers = site.data.publications | sort: 'date' | reverse %}
+{% assign groups = papers | group_by: 'year' | sort: 'name' | reverse %}
+<section class="jz-section" id="jz-publications" aria-label="Publications page">
+  <div class="jz-section-head"><h1 class="jz-page-heading">Publications</h1><a class="jz-orcid-link" href="{{ site.data.site.orcid }}" target="_blank" rel="noopener">{{ papers.size }} works · ORCID ↗</a></div>
+  <div class="jz-publication-years">
+    {% for group in groups %}<details class="jz-publication-year"{% if forloop.first %} open{% endif %}><summary><span class="jz-publication-year-label">{{ group.name }}</span><span class="jz-publication-year-count">{{ group.items.size }} {% if group.items.size == 1 %}publication{% else %}publications{% endif %}</span></summary><ul class="jz-publication-entries">
+      {% assign entries = group.items | sort: 'date' | reverse %}
+      {% for paper in entries %}<li class="jz-publication-entry"><time class="jz-publication-date" datetime="{{ paper.date }}">{% include date.html value=paper.date %}</time><div><a class="jz-publication-title" href="https://doi.org/{{ paper.doi }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a><p class="jz-publication-journal">{{ paper.journal | escape }}</p></div></li>{% endfor %}
+    </ul></details>{% endfor %}
+  </div>
+</section>

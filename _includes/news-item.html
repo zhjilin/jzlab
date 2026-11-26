@@ -1,0 +1,1 @@
+<li class="jz-update"><time datetime="{{ include.update.date }}">{% include date.html value=include.update.date %}</time>{% if include.update.link %}<a href="{{ include.update.link }}" target="_blank" rel="noopener">{{ include.update.text | escape }}</a>{% else %}<p>{{ include.update.text | escape }}</p>{% endif %}</li>

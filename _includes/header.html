@@ -1,0 +1,10 @@
+<header class="jz-header">
+  <canvas class="jz-binary-rain" id="jz-header-binary-rain" aria-hidden="true"></canvas>
+  <a href="{{ '/' | relative_url }}" class="jz-brand" aria-label="JZ LAB"><span aria-hidden="true">J</span><svg class="jz-logo-z" viewBox="0 0 44 48" role="img" aria-label="RNA strand forming the letter Z"><title>RNA strand forming the letter Z</title><path d="M5 5H39M5 43H39" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M38 6C30 9 41 12 31 16C21 20 32 23 22 27C12 31 23 35 6 42" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M31 16L23 13M22 27L14 24M14 36L6 33" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="13" r="2.2" fill="currentColor"/><circle cx="14" cy="24" r="2.2" fill="currentColor"/><circle cx="6" cy="33" r="2.2" fill="currentColor"/></svg><span class="jz-logo-lab" aria-hidden="true"><span>L</span><svg class="jz-logo-a" viewBox="0 0 38 48"><path d="M3 43L19 5L35 43M9 32H29" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="miter"/><path class="jz-logo-i" d="M16.5 17H21.5M19 17V28M16.5 28H21.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>B</span></span></a>
+  <nav class="jz-nav" aria-label="Website navigation">
+    <a href="{{ '/' | relative_url }}"{% if page.nav == 'research' %} aria-current="page"{% endif %}>Research</a>
+    <a href="{{ '/publications/' | relative_url }}"{% if page.nav == 'publications' %} aria-current="page"{% endif %}>Publications</a>
+    <a href="{{ '/team/' | relative_url }}"{% if page.nav == 'team' %} aria-current="page"{% endif %}>Team</a>
+    <a class="jz-workspace-link" href="https://workbuddy.link/p/Aop8EhQEMnpVwMIJKOkDu2" rel="noopener">Lab workspace <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>

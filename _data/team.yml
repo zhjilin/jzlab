@@ -1,0 +1,27 @@
+- name: Yicen Zhou
+  group: phd
+  status: PhD student · 2023 cohort
+  detail: Co-supervised with Dr. Jian Yan
+  portrait: /assets/images/team-yicen.webp
+- name: Shanxin Lyu
+  group: phd
+  status: PhD student · 2023 cohort
+  portrait: null
+  initials: SL
+- name: Yuanyuan Zhang
+  group: phd
+  status: PhD student · 2024 cohort
+  portrait: /assets/images/team-yuanyuan.webp
+- name: Yijin Wang
+  group: master
+  status: Master student · 2025 cohort
+  portrait: null
+  initials: YW
+- name: Bo Pang
+  group: undergraduate
+  status: Undergraduate · BISI-CityU
+  portrait: /assets/images/team-bo.webp
+- name: Peisen Tang
+  group: undergraduate
+  status: Undergraduate student
+  portrait: /assets/images/team-peisen.webp

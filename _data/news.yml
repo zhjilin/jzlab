@@ -1,0 +1,25 @@
+- date: '2025-11-14'
+  dateLabel: 14 Nov, 2025
+  text: The MoRNiNG database manuscript has been accepted by Genomics, Proteomics and Bioinformatics (GPB).
+  link: null
+  source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/_data/news.yml
+- date: '2025-10-14'
+  dateLabel: 14 October, 2025
+  text: The puffer fish paper is published in Advanced Science.
+  link: null
+  source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/_data/news.yml
+- date: '2023-01-03'
+  dateLabel: 03 January, 2023
+  text: Two PhD students offcially joined the lab, welcome!
+  link: null
+  source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/_data/news.yml
+- date: '2022-04-06'
+  dateLabel: 06 April, 2022
+  text: PhD and research assistant positions are available!
+  link: null
+  source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/_data/news.yml
+- date: '2022-04-06'
+  dateLabel: 06 April, 2022
+  text: JZ lab is online, for more details of Dr. Jilin Zhang, see Jilin Zhang @ CityU
+  link: https://scholars.cityu.edu.hk/en/persons/jilin-zhang(6d4beccd-7ec5-4423-a8bc-207ba5fbb6d6).html
+  source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/_data/news.yml

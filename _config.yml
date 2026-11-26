@@ -1,0 +1,18 @@
+title: JZ LAB
+description: Dissecting the functional roles of regulatory elements encrypted in the genome.
+url: https://jzlab.net
+baseurl: ""
+timezone: Asia/Hong_Kong
+markdown: kramdown
+exclude:
+  - README.md
+  - CREDITS.md
+  - Gemfile
+  - Gemfile.lock
+  - amplify.yml
+  - vendor
+  - .bundle
+  - .gitignore
+  - .jekyll-cache
+  - .jekyll-metadata
+  - .sass-cache

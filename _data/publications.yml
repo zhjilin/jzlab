@@ -1,0 +1,401 @@
+- title: 'Modtector: ultra-fast modification signal mining on mapped sequencing reads'
+  journal: Bioinformatics
+  date: 2026-09
+  year: 2026
+  doi: 10.1093/bioinformatics/btag627
+  orcid_put_code: 228341014
+  source: https://scholars.cityu.edu.hk/en/publications/026b1c8f-2dda-4ba2-8d67-6e11dea35167
+  figure: /assets/images/paper-228341014.webp
+  figure_width: 560
+  figure_height: 356
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8556/13533567/edd5ffd70ea0/btag627f1.webp
+  figure_credit: Original published figure · Bioinformatics.
+  figure_source_is_pdf: false
+- title: NuRD-enabled CTCF-TET crosstalk orchestrates epigenome reprogramming and genome architecture
+  journal: Molecular Cell
+  date: '2026-07-02'
+  year: 2026
+  doi: 10.1016/j.molcel.2026.05.010
+  orcid_put_code: 217753724
+  source: https://scholars.cityu.edu.hk/en/publications/0910fc56-d5d4-456d-a67d-d379008873e0
+  figure: /assets/images/paper-217753724.webp
+  figure_width: 560
+  figure_height: 771
+  figure_label: Published Figure 1
+  figure_source: https://ars.els-cdn.com/content/image/1-s2.0-S1097276526003163-gr1.jpg
+  figure_credit: Original published figure · Molecular Cell.
+  figure_source_is_pdf: false
+- title: Augmented prediction of multi-species protein–RNA interactions using evolutionary conservation of RNA-binding
+    proteins
+  journal: Nature Communications
+  date: '2026-04-27'
+  year: 2026
+  doi: 10.1038/s41467-026-72351-6
+  orcid_put_code: 220196088
+  source: https://scholars.cityu.edu.hk/en/publications/6badfa42-65ce-4256-84ad-8d115dec305c
+  figure: /assets/images/paper-220196088.webp
+  figure_width: 560
+  figure_height: 755
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b692/13324433/1649ff138181/41467_2026_72351_Fig1_HTML.jpg
+  figure_credit: Original published figure · Nature Communications.
+  figure_source_is_pdf: false
+- title: Single-nucleus epigenomic profiling of the adult human central nervous system unveils epigenetic memory
+    of developmental programs
+  journal: Nature Neuroscience
+  date: 2026-04
+  year: 2026
+  doi: 10.1038/s41593-026-02208-0
+  orcid_put_code: 219956927
+  source: https://scholars.cityu.edu.hk/en/publications/4f4407f4-b358-4fbc-87cc-c87375772ef7
+  figure: /assets/images/paper-219956927.webp
+  figure_width: 560
+  figure_height: 733
+  figure_label: Published Figure 1
+  figure_source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41593-026-02208-0/MediaObjects/41593_2026_2208_Fig1_HTML.png
+  figure_credit: Original published figure · Nature Neuroscience.
+  figure_source_is_pdf: false
+- title: 'MoRNiNG: A Database of RNA Modification Sites Associated with RNA Secondary Structure Dynamics'
+  journal: Genomics, Proteomics and Bioinformatics
+  date: '2025-11-14'
+  year: 2025
+  doi: 10.1093/gpbjnl/qzaf106
+  orcid_put_code: 197197082
+  source: https://scholars.cityu.edu.hk/en/publications/b9f325f5-0df3-4eb2-99ae-0e94764f0e88
+  role: Corresponding author
+  figure: /assets/images/paper-197197082.webp
+  figure_width: 560
+  figure_height: 626
+  figure_label: Graphical abstract
+  figure_source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/images/pubpic/GPB_2025.png
+  figure_credit: Original paper figure supplied in the lab repository.
+  figure_source_is_pdf: false
+- title: Patterns and Processes of Genomic Evolution Inferred From the Ten Smallest Vertebrate Genomes
+  journal: Advanced Science
+  date: '2025-10-13'
+  year: 2025
+  doi: 10.1002/advs.202417251
+  orcid_put_code: 198773197
+  source: https://scholars.cityu.edu.hk/en/publications/68616628-7a82-43e2-929b-e7fbb3abea6c
+  role: Corresponding author
+  figure: /assets/images/paper-198773197.webp
+  figure_width: 394
+  figure_height: 515
+  figure_label: Paper graphic
+  figure_source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/images/pubpic/advs_2025.jpg
+  figure_credit: Original paper figure supplied in the lab repository.
+  figure_source_is_pdf: false
+- title: Multi-layered dosage compensation of the avian Z chromosome by increased transcriptional burst frequency
+    and elevated translational rates
+  journal: Nature Communications
+  date: '2025-10-13'
+  year: 2025
+  doi: 10.1038/s41467-025-64817-w
+  orcid_put_code: 207178380
+  source: https://scholars.cityu.edu.hk/en/publications/48040cc1-7490-4114-8303-ffe6eab3fa8a
+  figure: /assets/images/paper-207178380.webp
+  figure_width: 560
+  figure_height: 251
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/db07/12518621/0b92bd1be7f2/41467_2025_64817_Fig1_HTML.jpg
+  figure_credit: Original published figure · Nature Communications.
+  figure_source_is_pdf: false
+- title: Shared requirement for MYC upstream super-enhancer region in tissue regeneration and cancer
+  journal: Life Science Alliance
+  date: 2025-06
+  year: 2025
+  doi: 10.26508/lsa.202403090
+  orcid_put_code: 186608501
+  source: https://scholars.cityu.edu.hk/en/publications/d4cc8ebc-1cd4-4ca2-bab7-8f2a99ab1c44
+  figure: /assets/images/paper-186608501.webp
+  figure_width: 560
+  figure_height: 784
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/08eb/11969384/ef4275a2b101/LSA-2024-03090_Fig1.jpg
+  figure_credit: Original published figure · Life Science Alliance.
+  figure_source_is_pdf: false
+- title: Specificity landscapes of 40 R2R3-MYBs reveal how paralogs target different cis-elements by homodimeric
+    binding
+  journal: iMeta
+  date: 2025-04
+  year: 2025
+  doi: 10.1002/imt2.70009
+  orcid_put_code: 184068944
+  source: https://scholars.cityu.edu.hk/en/publications/ad2ff72a-75de-455e-a55f-85612a7d66ed
+  figure: /assets/images/paper-184068944.webp
+  figure_width: 560
+  figure_height: 454
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1e54/11995187/38ed28b7e157/IMT2-4-e70009-g001.jpg
+  figure_credit: Original published figure · iMeta.
+  figure_source_is_pdf: false
+- title: DNA methylation patterns of transcription factor binding regions characterize their functional and evolutionary
+    contexts
+  journal: Genome Biology
+  date: '2024-06-06'
+  year: 2024
+  doi: 10.1186/s13059-024-03218-6
+  orcid_put_code: 168856759
+  source: https://scholars.cityu.edu.hk/en/publications/f6c5dc48-bafd-473d-90b6-5a1ec4c8dabd
+  figure: /assets/images/paper-168856759.webp
+  figure_width: 560
+  figure_height: 573
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d96c/11155190/c013dfc53bdf/13059_2024_3218_Fig1_HTML.jpg
+  figure_credit: Original published figure · Genome Biology.
+  figure_source_is_pdf: false
+- title: On-chip droplet analysis and cell spheroid screening by capillary wrapping enabled shape-adaptive ferrofluid
+    transporters
+  journal: Lab on a Chip
+  date: '2024-03-21'
+  year: 2024
+  doi: 10.1039/d3lc00906h
+  orcid_put_code: 159085558
+  source: https://scholars.cityu.edu.hk/en/publications/5ed35dda-483a-4a19-952f-e6070a256f5b
+  figure: /assets/images/paper-159085558.webp
+  figure_width: 560
+  figure_height: 387
+  figure_label: Published Figure 1
+  figure_source: https://scholars.cityu.edu.hk/ws/portalfiles/portal/195654894/193328781.pdf
+  figure_credit: Original Figure 1 from the published paper, hosted by CityUHK Scholars · CC BY-NC 3.0.
+  figure_source_is_pdf: true
+- title: Populational pan-ethnic screening panel enabled by deep whole genome sequencing
+  journal: npj Genomic Medicine
+  date: '2023-11-20'
+  year: 2023
+  doi: 10.1038/s41525-023-00383-8
+  orcid_put_code: 147575222
+  source: https://scholars.cityu.edu.hk/en/publications/f6631413-a9f4-42a5-a9c1-20c3aca41fd4
+  role: Corresponding author
+  figure: /assets/images/paper-147575222.webp
+  figure_width: 560
+  figure_height: 373
+  figure_label: Published figure excerpt
+  figure_source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/images/pubpic/npjGM_2023.png
+  figure_credit: Original paper figure supplied in the lab repository.
+  figure_source_is_pdf: false
+- title: The highly conserved RNA-binding specificity of nucleocapsid protein facilitates the identification of
+    drugs with broad anti-coronavirus activity
+  journal: Computational and Structural Biotechnology Journal
+  date: '2022-09-08'
+  year: 2022
+  doi: 10.1016/j.csbj.2022.09.007
+  orcid_put_code: 124562970
+  source: https://scholars.cityu.edu.hk/en/publications/629cbc4a-1bf6-4ab8-abd8-5b0c0b25b259
+  figure: /assets/images/paper-124562970.webp
+  figure_width: 560
+  figure_height: 359
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dd32/9485012/1b4bab8ffc9d/gr1.jpg
+  figure_credit: Original published figure · Computational and Structural Biotechnology Journal.
+  figure_source_is_pdf: false
+- title: Phylogeny and Sex Chromosome Evolution of Palaeognathae
+  journal: Journal of Genetics and Genomics
+  date: 2021-07
+  year: 2021
+  doi: 10.1016/j.jgg.2021.06.013
+  orcid_put_code: 103594837
+  source: http://dx.doi.org/10.1016/j.jgg.2021.06.013
+  role: Co-first author
+  figure: /assets/images/paper-103594837.webp
+  figure_width: 560
+  figure_height: 309
+  figure_label: Published Figure 1
+  figure_source: https://ars.els-cdn.com/content/image/1-s2.0-S1673852721001995-gr1.jpg
+  figure_credit: Original published figure · Journal of Genetics and Genomics.
+  figure_source_is_pdf: false
+- title: An atlas of the binding specificities of transcription factors in Pseudomonas aeruginosa directs prediction
+    of novel regulators in virulence
+  journal: Elife
+  date: '2021'
+  year: 2021
+  doi: 10.7554/eLife.61885
+  orcid_put_code: 92948851
+  source: http://www.ncbi.nlm.nih.gov/pubmed/33779544
+  figure: /assets/images/paper-92948851.webp
+  figure_width: 560
+  figure_height: 350
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ca77/8041468/928622245a43/elife-61885-fig1.jpg
+  figure_credit: Original published figure · Elife.
+  figure_source_is_pdf: false
+- title: A new duck genome reveals conserved and convergently evolved chromosome architectures of birds and mammals
+  journal: GigaScience
+  date: '2021'
+  year: 2021
+  doi: 10.1093/gigascience/giaa142
+  orcid_put_code: 91259985
+  source: http://www.ncbi.nlm.nih.gov/pubmed/33406261
+  figure: /assets/images/paper-91259985.webp
+  figure_width: 560
+  figure_height: 276
+  figure_label: Published figure excerpt
+  figure_source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/images/pubpic/giaa_2021duck.jpeg
+  figure_credit: Original paper figure supplied in the lab repository.
+  figure_source_is_pdf: false
+- title: CRISPR-assisted detection of RNA-protein interactions in living cells
+  journal: Nat. Methods
+  date: '2020'
+  year: 2020
+  doi: 10.1038/s41592-020-0866-0
+  orcid_put_code: 78814612
+  source: http://www.ncbi.nlm.nih.gov/pubmed/32572232
+  figure: /assets/images/paper-78814612.webp
+  figure_width: 560
+  figure_height: 290
+  figure_label: Published Figure 1
+  figure_source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-020-0866-0/MediaObjects/41592_2020_866_Fig1_HTML.png
+  figure_credit: Original published figure · Nat. Methods.
+  figure_source_is_pdf: false
+- title: Binding specificities of human RNA-binding proteins toward structured and linear RNA sequences
+  journal: Genome Res.
+  date: '2020'
+  year: 2020
+  doi: 10.1101/gr.258848.119
+  orcid_put_code: 78814611
+  source: http://www.ncbi.nlm.nih.gov/pubmed/32703884
+  role: Co-first author
+  figure: /assets/images/paper-78814611.webp
+  figure_width: 560
+  figure_height: 399
+  figure_label: Published figure excerpt
+  figure_source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/images/pubpic/GR_2020.png
+  figure_credit: Original paper figure supplied in the lab repository.
+  figure_source_is_pdf: false
+- title: The genome and transcriptome of Japanese flounder provide insights into flatfish asymmetry
+  journal: Nat. Genet.
+  date: '2017'
+  year: 2017
+  doi: 10.1038/ng.3732
+  orcid_put_code: 36929926
+  source: http://www.ncbi.nlm.nih.gov/pubmed/27918537
+  figure: /assets/images/paper-36929926.webp
+  figure_width: 560
+  figure_height: 405
+  figure_label: Published Figure 1
+  figure_source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fng.3732/MediaObjects/41588_2017_Article_BFng3732_Fig1_HTML.jpg
+  figure_credit: Original published figure · Nat. Genet..
+  figure_source_is_pdf: false
+- title: Mice deficient of  super-enhancer region reveal differential control mechanism between normal and pathological
+    growth
+  journal: Elife
+  date: '2017'
+  year: 2017
+  doi: 10.7554/eLife.23382
+  orcid_put_code: 36929924
+  source: http://www.ncbi.nlm.nih.gov/pubmed/28583252
+  figure: /assets/images/paper-36929924.webp
+  figure_width: 560
+  figure_height: 472
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9d78/5461110/8e13e86e4fbf/elife-23382-fig1.jpg
+  figure_credit: Original published figure · Elife.
+  figure_source_is_pdf: false
+- title: Genomic and Transcriptomic Analyses of Avian Sex Chromosomes and Sex-Linked Genes
+  journal: Methods Mol. Biol.
+  date: '2017'
+  year: 2017
+  doi: 10.1007/978-1-4939-7216-6_4
+  orcid_put_code: 36929925
+  source: http://www.ncbi.nlm.nih.gov/pubmed/28809014
+- title: CRISPR/Cas9 screening using unique molecular identifiers
+  journal: Mol. Syst. Biol.
+  date: '2017'
+  year: 2017
+  doi: 10.15252/msb.20177834
+  orcid_put_code: 38332499
+  source: http://www.ncbi.nlm.nih.gov/pubmed/28993443
+  figure: /assets/images/paper-38332499.webp
+  figure_width: 560
+  figure_height: 440
+  figure_label: Published Figure 2
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/017b/5658704/b0767b219d02/MSB-13-945-g002.jpg
+  figure_credit: Original published figure · Mol. Syst. Biol..
+  figure_source_is_pdf: false
+- title: Improving the ostrich genome assembly using optical mapping data
+  journal: Gigascience
+  date: '2015'
+  year: 2015
+  doi: 10.1186/s13742-015-0062-9
+  orcid_put_code: 36929927
+  source: http://www.ncbi.nlm.nih.gov/pubmed/25969728
+  figure: /assets/images/paper-36929927.webp
+  figure_width: 560
+  figure_height: 46
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/df43/4427950/2bdfc7f5b653/13742_2015_62_Fig1_HTML.jpg
+  figure_credit: Original published figure · Gigascience.
+  figure_source_is_pdf: false
+- title: Whole-genome sequence of a flatfish provides insights into ZW sex chromosome evolution and adaptation to
+    a benthic lifestyle
+  journal: Nat. Genet.
+  date: '2014'
+  year: 2014
+  doi: 10.1038/ng.2890
+  orcid_put_code: 23886458
+  source: http://www.ncbi.nlm.nih.gov/pubmed/24487278
+  figure: /assets/images/paper-23886458.webp
+  figure_width: 560
+  figure_height: 433
+  figure_label: Published Figure 1
+  figure_source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fng.2890/MediaObjects/41588_2014_Article_BFng2890_Fig1_HTML.jpg
+  figure_credit: Original published figure · Nat. Genet..
+  figure_source_is_pdf: false
+- title: Temporal genomic evolution of bird sex chromosomes
+  journal: BMC Evol. Biol.
+  date: '2014'
+  year: 2014
+  doi: 10.1186/s12862-014-0250-8
+  orcid_put_code: 23886459
+  source: http://www.ncbi.nlm.nih.gov/pubmed/25527260
+  figure: /assets/images/paper-23886459.webp
+  figure_width: 560
+  figure_height: 394
+  figure_label: Published Figure 1
+  figure_source: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4df1/4272511/d9f322f8a178/12862_2014_250_Fig1_HTML.jpg
+  figure_credit: Original published figure · BMC Evol. Biol..
+  figure_source_is_pdf: false
+- title: Complex evolutionary trajectories of sex chromosomes across bird taxa
+  journal: Science
+  date: '2014'
+  year: 2014
+  doi: 10.1126/science.1246338
+  orcid_put_code: 23886456
+  source: http://www.ncbi.nlm.nih.gov/pubmed/25504727
+  role: Co-first author
+  figure: /assets/images/paper-23886456.webp
+  figure_width: 560
+  figure_height: 449
+  figure_label: Published figure excerpt
+  figure_source: https://raw.githubusercontent.com/zhjilin/jzlab.github.io/gh-pages/images/pubpic/Science_2014bird.jpeg
+  figure_credit: Original paper figure supplied in the lab repository.
+  figure_source_is_pdf: false
+- title: Camelid genomes reveal evolution and adaptation to desert environments
+  journal: Nat Commun
+  date: '2014'
+  year: 2014
+  doi: 10.1038/ncomms6188
+  orcid_put_code: 23886455
+  source: http://www.ncbi.nlm.nih.gov/pubmed/25333821
+  figure: /assets/images/paper-23886455.webp
+  figure_width: 560
+  figure_height: 477
+  figure_label: Published Figure 1
+  figure_source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fncomms6188/MediaObjects/41467_2014_Article_BFncomms6188_Fig1_HTML.jpg
+  figure_credit: Original published figure · Nat Commun.
+  figure_source_is_pdf: false
+- title: The tiger genome and comparative analysis with lion and snow leopard genomes
+  journal: Nat Commun
+  date: '2013'
+  year: 2013
+  doi: 10.1038/ncomms3433
+  orcid_put_code: 23886457
+  source: http://www.ncbi.nlm.nih.gov/pubmed/24045858
+  figure: /assets/images/paper-23886457.webp
+  figure_width: 560
+  figure_height: 221
+  figure_label: Published Figure 1
+  figure_source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fncomms3433/MediaObjects/41467_2013_Article_BFncomms3433_Fig1_HTML.jpg
+  figure_credit: Original published figure · Nat Commun.
+  figure_source_is_pdf: false

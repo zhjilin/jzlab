@@ -1,0 +1,19 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - ruby --version
+        - gem install bundler -v 2.6.9 --no-document
+        - bundle config set --local path vendor/bundle
+        - bundle install
+    build:
+      commands:
+        - JEKYLL_ENV=production bundle exec jekyll build
+  artifacts:
+    baseDirectory: _site
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - vendor/bundle/**/*
