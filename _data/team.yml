@@ -1,27 +1,86 @@
+- name: Shanxin Lyu
+  group: phd
+  period: current
+  status: PhD student · 2023 cohort
+  initials: SL
 - name: Yicen Zhou
   group: phd
+  period: current
   status: PhD student · 2023 cohort
   detail: Co-supervised with Dr. Jian Yan
   portrait: /assets/images/team-yicen.webp
-- name: Shanxin Lyu
-  group: phd
-  status: PhD student · 2023 cohort
-  portrait: null
-  initials: SL
 - name: Yuanyuan Zhang
   group: phd
+  period: current
   status: PhD student · 2024 cohort
   portrait: /assets/images/team-yuanyuan.webp
+- name: Jiahui Ma
+  group: master
+  period: current
+  status: Master student
+  initials: JM
 - name: Yijin Wang
   group: master
-  status: Master student · 2025 cohort
-  portrait: null
+  period: past
+  status: Master student · previous
   initials: YW
-- name: Bo Pang
+- name: Xingyu Zhou
+  group: master
+  period: past
+  status: Master student · previous
+  initials: XZ
+- name: LIMBU Pomu Iksha Hangma
   group: undergraduate
-  status: Undergraduate · BISI-CityU
-  portrait: /assets/images/team-bo.webp
+  period: current
+  status: FYP student
+  initials: LP
 - name: Peisen Tang
   group: undergraduate
-  status: Undergraduate student
+  period: past
+  status: FYP student · past
   portrait: /assets/images/team-peisen.webp
+- name: Zhuoting Zhang
+  group: undergraduate
+  period: past
+  status: FYP student · past
+  initials: ZZ
+- name: Yu-chen Lin
+  group: undergraduate
+  period: past
+  status: FYP student · past
+  initials: YL
+- name: AU YEUNG Tsz Lok
+  group: undergraduate
+  period: past
+  status: FYP student · past
+  initials: AT
+- name: Bo Pang
+  group: rotation
+  period: current
+  status: Rotation student
+  portrait: /assets/images/team-bo.webp
+- name: Chen Ka Hei
+  group: rotation
+  period: current
+  status: Rotation student
+  initials: CK
+- name: Ruixuan Zha
+  group: rotation
+  period: past
+  status: Rotation student · past
+  initials: RZ
+- name: Siyi Chen
+  group: rotation
+  period: past
+  status: Rotation student · past
+  initials: SC
+- name: Houze Chen
+  group: rotation
+  period: past
+  status: Rotation student · past
+  initials: HC
+- name: Shiyu Zhu
+  group: rotation
+  period: past
+  status: Rotation student · past
+  initials: SZ
