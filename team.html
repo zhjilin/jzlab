@@ -21,9 +21,9 @@ permalink: /team/
             <div class="jz-pi-links"><a href="https://scholars.cityu.edu.hk/en/persons/jilzhang/" target="_blank" rel="noopener">CityUHK profile ↗</a><a href="https://orcid.org/0000-0002-9976-1605" target="_blank" rel="noopener">ORCID ↗</a><a href="mailto:jilzhang@cityu.edu.hk">Contact</a></div>
           </div>
         </article>
-{% assign groups = "phd|PhD students,master|Master students,undergraduate|Undergraduate (FYP),rotation|Rotation students" | split: "," %}
+{% assign groups = "phd|PhD Student,master|Master Student,undergraduate|Undergraduate (FYP),rotation|Rotation Student" | split: "," %}
 {% for groupEntry in groups %}{% assign key = groupEntry | split: "|" | first %}{% assign label = groupEntry | split: "|" | last %}{% assign members = site.data.team | where: "group", key %}
-        <section class="jz-team-group" aria-label="{{ label }}" id="jz-group-{{ key }}"><h2>{{ label }}<span class="jz-team-count">{{ members.size }}</span></h2><div class="jz-team-grid" id="jz-{{ key }}-grid">
+        <section class="jz-team-group" aria-label="{{ label }}" id="jz-group-{{ key }}"><h2>{{ label }}</h2><div class="jz-team-grid" id="jz-{{ key }}-grid">
 {% for person in members %}<article class="jz-person{% if person.period == 'past' %} is-past{% endif %}" data-group="{{ person.group }}" data-period="{{ person.period }}">{% if person.portrait %}<img class="jz-person-photo" src="{{ person.portrait | relative_url }}" alt="{{ person.name }}" loading="lazy">{% else %}<div class="jz-person-monogram" aria-hidden="true"><svg class="jz-smiley" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" role="img" aria-label="portrait placeholder"><circle cx="12" cy="12" r="9.2"/><circle cx="8.7" cy="9.9" r="1" fill="currentColor" stroke="none"/><circle cx="15.3" cy="9.9" r="1" fill="currentColor" stroke="none"/><path d="M7.7 14.1c1.15 1.55 2.6 2.35 4.3 2.35s3.15-.8 4.3-2.35"/></svg></div>{% endif %}<h3>{{ person.name | escape }}</h3><p class="jz-person-meta">{{ person.status | escape }}<span class="jz-period-chip">{{ person.period | default: 'current' }}</span></p>{% if person.detail %}<p>{{ person.detail | escape }}</p>{% endif %}</article>{% endfor %}
 </div></section>
 {% endfor %}
