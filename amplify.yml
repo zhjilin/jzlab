@@ -5,11 +5,12 @@ frontend:
       commands:
         - ruby --version
         - gem install bundler -v 2.6.9 --no-document
+        - bundle --version
         - bundle config set --local path vendor/bundle
         - bundle install
     build:
       commands:
-        - JEKYLL_ENV=production bundle exec jekyll build
+        - JEKYLL_ENV=production bundle exec jekyll build --trace
   artifacts:
     baseDirectory: _site
     files:
